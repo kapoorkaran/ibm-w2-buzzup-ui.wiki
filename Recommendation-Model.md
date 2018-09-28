@@ -33,7 +33,7 @@ Release:
 ```
 ```
 Watched: 
-{"userWatched":"boolean",
+{"user":User,
 "movieName":Movie
 }```
 
