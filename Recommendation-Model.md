@@ -37,8 +37,7 @@ Watched:
 "movieName":Movie
 }```
 
-```
-Genre:
+```Genre:
 {
 "genreList":List<Genre>
 }```
