@@ -1,0 +1,16 @@
+```User:
+{"emailId":"String",
+ "password":"String",
+ "userMobile":"String",
+ "userName":"String",
+ "userGender":"String",
+ "age":"String",
+ "city":"String",
+ "fburl":"String",
+ "twitterurl":"String",
+ "prefLang":"String[]",
+ "movieGenre":"String[]",
+ "eventCategory":"String[]",
+ "userRole":"String"
+}
+```
