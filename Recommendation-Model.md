@@ -22,6 +22,10 @@ Movie:
 {"movieName":"String",
  "releaseDate":"LocalDate",
  "ratings":"float"
+ "cast":"String",
+ "description":"String",
+ "duration":"String",
+ "reviews":"String",
  "userList":List<User>
 }
 ```
