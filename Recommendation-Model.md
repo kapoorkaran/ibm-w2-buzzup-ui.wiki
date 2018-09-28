@@ -8,7 +8,9 @@ User:
 ```
 ```
 City:
-{"movieList":"List<Movie>",
+{
+ "cityId":"String",
+ "movieList":"List<Movie>",
  "theatreList":"List<Theatre>"
 }
 ```
