@@ -3,14 +3,14 @@ User:
 {
  "userName":"String",
  "city": City,
- "movies":"List<Movie>"
+ "movies":List<Movie>
 }
 ```
 ```
 City:
 {
- "cityId":"String",
- "movieList":"List<Movie>"
+ "cityName":"String",
+ "movieList":List<Movie>
 }
 ```
 
@@ -20,41 +20,32 @@ City:
 ```
 Movie:
 {"movieName":"String",
- "description":"String"
- "cast":"String",
- "language":"String",
- "genre":"String",
  "releaseDate":"LocalDate",
- "duration":"String",
- "reviews":"String",
- "ratings":"float",
- "movieEvents":"List<MovieEvents>",
- "backGroundPoster":"String",
- "cardPoster":"String",
- "theatres":"List<Theatre>" 
+ "ratings":"float"
+ "userList":List<User>
 }
 ```
 ```
 Release:
-{"releaseDate":"LocalDate",
- Movie:{"movieName":"String"}
+{"city":City,
+ "movieName":Movie
 }
 ```
 ```
 Watched: 
 {"userWatched":"boolean",
- Movie:{movieName:"String"}
+"movieName":Movie
 }```
 
 ```
 Genre:
 {
-"genreList":"List<Genre>"
+"genreList":List<Genre>
 }```
 
 ```
 Genretype:
 {
-"genreName":"String",
-movie:{"movieName":"String"}
+"genre":Genre
+"movie":Movie
 }```
