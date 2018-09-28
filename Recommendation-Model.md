@@ -1,4 +1,5 @@
-```User:
+```
+User:
 {"emailId":"String",
  "password":"String",
  "userMobile":"String",
@@ -12,14 +13,20 @@
  "movieGenre":"String[]",
  "eventCategory":"String[]",
  "userRole":"String"
-}```
-
-```City:
+}
+```
+```
+City:
 {"movieList":"List<Movie>",
  "theatreList":"List<Theatre>"
-}```
+}
+```
 
-```Movie:
+
+
+
+```
+Movie:
 {"movieName":"String",
  "description":"String"
  "cast":"String",
@@ -35,22 +42,26 @@
  "theatres":"List<Theatre>" 
 }
 ```
-```Release:
+```
+Release:
 {"releaseDate":"LocalDate",
  Movie:{"movieName":"String"}
 }
 ```
-```Watched: 
+```
+Watched: 
 {"userWatched":"boolean",
  Movie:{movieName:"String"}
 }```
 
-```Genre:
+```
+Genre:
 {
 "genreList":"List<Genre>"
 }```
 
-```Genretype:
+```
+Genretype:
 {
 "genreName":"String",
 movie:{"movieName":"String"}
