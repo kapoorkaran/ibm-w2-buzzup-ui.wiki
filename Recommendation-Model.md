@@ -2,7 +2,7 @@
 User:
 {
  "userName":"String",
- City:{"city":"String"},
+ "city": City,
  "movies":"List<Movie>"
 }
 ```
