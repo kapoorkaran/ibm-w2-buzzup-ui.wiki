@@ -2,16 +2,15 @@
 User:
 {
  "userName":"String",
- "city":"String",
- "moviesWatched":"String[]"
+ City:{"city":"String"},
+ "movies":"List<Movie>"
 }
 ```
 ```
 City:
 {
  "cityId":"String",
- "movieList":"List<Movie>",
- "theatreList":"List<Theatre>"
+ "movieList":"List<Movie>"
 }
 ```
 
