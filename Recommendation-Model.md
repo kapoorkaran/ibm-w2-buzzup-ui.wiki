@@ -35,15 +35,21 @@ Release:
 Watched: 
 {"user":User,
 "movieName":Movie
-}```
+}
+```
 
-```Genre:
+```
+Genre:
 {
 "genreList":List<Genre>
-}```
+}
+```
 
-```Genretype:
+
+```
+Genretype:
 {
 "genre":Genre
 "movie":Movie
-}```
+}
+```
