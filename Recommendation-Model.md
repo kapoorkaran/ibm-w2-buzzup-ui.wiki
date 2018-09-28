@@ -42,8 +42,7 @@ Watched:
 "genreList":List<Genre>
 }```
 
-```
-Genretype:
+```Genretype:
 {
 "genre":Genre
 "movie":Movie
